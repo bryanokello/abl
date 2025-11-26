@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#0b1b44" />
+      <stop offset="1" stop-color="#122b76" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#g)" />
+  <g fill="#fff" font-family="Montserrat, Arial, sans-serif" font-weight="900">
+    <text x="60" y="140" font-size="64">Acholi Basketball League</text>
+    <text x="60" y="220" font-size="36" fill="#ffd200">Playoffs Quarter Finals — 29 Nov</text>
+  </g>
+</svg>
